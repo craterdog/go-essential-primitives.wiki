@@ -7,7 +7,7 @@ component types, a string is immutable.
 
 ⚠️  Note, the Go intrinsic `string` data type is really a string of characters,
 which is a specific type of string with an overly general name.  Our use of the
-term "string" refers to a general classification of string types containing nine
+term "string" refers to a general classification of string types containing eight
 different types of strings:
  * `Binary` - A binary type is a string of base 64 encoded bytes representing
  arbitrary data.
