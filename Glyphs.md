@@ -6,10 +6,7 @@ character).  Each glyph has the following string format:
 ```
 $glyph: "'" (ESCAPE | ~[CONTROL]) "'"
 ```
-The source of this format is Bali Document Notation™ (Bali) defined
-[here](https://github.com/bali-nebula/go-document-notation/blob/main/v3/syntax.cdsn).
-
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/GlyphClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/GlyphClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -20,14 +17,15 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	pri "github.com/craterdog/go-essential-primitives/v8"
 )
 
 func main() {
 	// Create some new glyphs using the module level constructor shortcuts.
-	var glyph = doc.Glyph('😊')
+	var glyph = pri.Glyph('😊')
 	fmt.Println(glyph)
-	glyph = doc.GlyphFromInteger(30028)
+	glyph = pri.GlyphFromInteger(30028)
 	fmt.Println(glyph)
 }
 ```
+[Try it out in the Go Playground...]()

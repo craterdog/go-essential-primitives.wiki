@@ -11,10 +11,7 @@ Each instruction string has the following string format:
 ```
 $INSTRUCTION: ':' BASE16{4}
 ```
-The source of this format is Bali Document Notation™ (Bali) defined
-[here](https://github.com/bali-nebula/go-document-notation/blob/main/v3/syntax.cdsn).
-
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/BytecodeClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/BytecodeClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -25,16 +22,16 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	pri "github.com/craterdog/go-essential-primitives/v8"
 )
 
 func main() {
 	// Create some new bytecode strings using the module level constructor shortcuts.
-	var bytecode = doc.Bytecode(`'>
+	var bytecode = pri.Bytecode(`'>
     :0000:1234:abcd
 <'`)
 	fmt.Println(bytecode)
-	bytecode = doc.Bytecode(
+	bytecode = pri.Bytecode(
 		[]uint16{0, 1, 2, 3, 4, 5},
 	)
 	fmt.Println(bytecode)
@@ -48,3 +45,4 @@ func main() {
 	}
 }
 ```
+[Try it out in the Go Playground...]()

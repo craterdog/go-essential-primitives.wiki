@@ -7,10 +7,7 @@ Each name string has the following string format:
 $name: ('/' identifier)+
 $identifier: LETTER (LETTER | DIGIT | '-')*
 ```
-The source of this format is Bali Document Notation™ (Bali) defined
-[here](https://github.com/bali-nebula/go-document-notation/blob/main/v3/syntax.cdsn).
-
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/NameClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/NameClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -21,15 +18,15 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	pri "github.com/craterdog/go-essential-primitives/v8"
 )
 
 func main() {
 	// Create some new name strings using the module level constructor shortcuts.
-	var name = doc.NameFromSource("/bali-nebula")
+	var name = pri.NameFromSource("/bali-nebula")
 	fmt.Println(name)
-	name = doc.Name(
-		[]doc.Identifier{
+	name = pri.Name(
+		[]pri.Identifier{
 			"bali-nebula",
 			"types",
 			"elements",
@@ -47,3 +44,4 @@ func main() {
 	}
 }
 ```
+[Try it out in the Go Playground...]()

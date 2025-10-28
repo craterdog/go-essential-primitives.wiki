@@ -10,10 +10,7 @@ Each binary string has the following string format:
 ```
 binary$: "'>" (BASE64 | SPACE | EOL)* "<'"
 ```
-The source of this format is Bali Document Notation™ (Bali) defined
-[here](https://github.com/bali-nebula/go-document-notation/blob/main/v3/syntax.cdsn).
-
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/BinaryClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/BinaryClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -24,12 +21,12 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	pri "github.com/craterdog/go-essential-primitives/v8"
 )
 
 func main() {
 	// Create some new binary strings using the module level constructor shortcuts.
-	var binary = doc.Binary(
+	var binary = pri.Binary(
 		`'>
     ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
     0123456789+/ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmn
@@ -38,7 +35,7 @@ func main() {
 `,
 	)
 	fmt.Println(binary)
-	binary = doc.Binary([]byte{0, 1, 2, 3, 4, 5})
+	binary = pri.Binary([]byte{0, 1, 2, 3, 4, 5})
 	fmt.Println(binary)
 	fmt.Println()
 
@@ -50,3 +47,4 @@ func main() {
 	}
 }
 ```
+[Try it out in the Go Playground...]()

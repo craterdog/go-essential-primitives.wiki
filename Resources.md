@@ -7,10 +7,7 @@ Each resource has the following string format:
 ```
 $resource: '<' SCHEME ':' ("//" AUTHORITY)? PATH ('?' QUERY)? ('#' FRAGMENT)? '>'
 ```
-The source of this format is Bali Document Notation™ (Bali) defined
-[here](https://github.com/bali-nebula/go-document-notation/blob/main/v3/syntax.cdsn).
-
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/ResourceClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/ResourceClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -21,14 +18,14 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	pri "github.com/craterdog/go-essential-primitives/v8"
 )
 
 func main() {
 	// Create some new resources using the module level constructor shortcuts.
-	var email = doc.Resource("<mailto:craterdog@google.com>")
+	var email = pri.Resource("<mailto:craterdog@google.com>")
 	fmt.Println("Resource:", email)
-	var craterdog = doc.Resource("<https://craterdog.com/About.html?sourceId=123#History>")
+	var craterdog = pri.Resource("<https://craterdog.com/About.html?sourceId=123#History>")
 	fmt.Println("Resource:", craterdog)
 
 	// Retrieve the parts.
@@ -39,3 +36,4 @@ func main() {
 	fmt.Println("Fragment:", craterdog.GetFragment())
 }
 ```
+[Try it out in the Go Playground...]()

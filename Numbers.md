@@ -7,9 +7,6 @@ Each number has the following string format:
 ```
 $number: POLAR | RECTANGULAR | IMAGINARY | REAL
 ```
-The source of this format is Bali Document Notation™ (Bali) defined
-[here](https://github.com/bali-nebula/go-document-notation/blob/main/v3/syntax.cdsn).
-
 A complex number is composed of a real and an imaginary part which may be
 represented in one of two ways:
  * _rectangular form_ - with a real `x` and imaginary `y` coordinate like `3+4i`
@@ -20,7 +17,7 @@ complex numbers.  And since the north and south poles of the sphere map to
 infinity (∞) and zero (0) respectively, the mathematical operations may include
 dividing by zero which is equal to infinity.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/NumberClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/NumberClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -31,12 +28,12 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	pri "github.com/craterdog/go-essential-primitives/v8"
 )
 
 func main() {
 	// Retrieve the class reference.
-	var class = doc.NumberClass()
+	var class = pri.NumberClass()
 
 	// Retrieve a class constant.
 	var infinity = class.Infinity()
@@ -54,3 +51,4 @@ func main() {
 	fmt.Println(class.Quotient(zero, zero)) // This is undefined.
 }
 ```
+[Try it out in the Go Playground...]()

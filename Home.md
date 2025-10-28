@@ -5,8 +5,6 @@ This module provides a high-level document framework on top of the base Go
 programming environment.  It provides the foundation for the Bali Nebula™
 technology pyramid.
 
-[![Pyramid](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/Pyramid.jpg)](https://github.com/orgs/bali-nebula/repositories)
-
 The module includes the following packages:
  * `elements` - a set of immutable elemental class types that add higher level
    functionality and constraints to the primitive Go data types.
@@ -19,7 +17,7 @@ The module includes the following packages:
  * `agents` - a set of agent class types that operate on the types of classes
    defined above.
 
-![UML Package Model](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/PackageModel.jpg)
+![UML Package Model](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/PackageModel.jpg)
 
 To view the details of a particular package or class defined in this module,
 click on the links listed in the side bar in the upper right corner [↗️](Home)
@@ -32,7 +30,7 @@ Coding Conventions found [here](https://github.com/craterdog/go-development-tool
 The following UML diagram shows the public constructor functions defined for
 each package contained in the module.
 
-![UML Module Constructor Functions](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/ModuleConstructorFunctions.jpg)
+![UML Module Constructor Functions](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/ModuleConstructorFunctions.jpg)
 
 The module interface exports these functions as a way to promote the class
 constructors—defined in each package—to the module level as universal

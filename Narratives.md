@@ -6,10 +6,7 @@ Each narrative string has the following string format:
 ```
 $narrative: '"' '>' (ANY | EOL)* '<' '"'
 ```
-The source of this format is Bali Document Notation™ (Bali) defined
-[here](https://github.com/bali-nebula/go-document-notation/blob/main/v3/syntax.cdsn).
-
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/NarrativeClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/NarrativeClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -20,12 +17,12 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	pri "github.com/craterdog/go-essential-primitives/v8"
 )
 
 func main() {
 	// Create a new narrative string using the module level constructor shortcut.
-	var haiku = doc.NarrativeFromSource(
+	var haiku = pri.NarrativeFromSource(
 		`">
     Cascading Water
     Shimmering in the Moonlight
@@ -45,3 +42,4 @@ func main() {
 	}
 }
 ```
+[Try it out in the Go Playground...]()

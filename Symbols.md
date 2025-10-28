@@ -7,10 +7,7 @@ Each symbol has the following string format:
 $symbol: '$' identifier*
 $identifier: LETTER (LETTER | DIGIT | '-')*
 ```
-The source of this format is Bali Document Notation™ (Bali) defined
-[here](https://github.com/bali-nebula/go-document-notation/blob/main/v3/syntax.cdsn).
-
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/SymbolClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/SymbolClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -21,12 +18,12 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	pri "github.com/craterdog/go-essential-primitives/v8"
 )
 
 func main() {
 	// Create a new symbol string using the module level constructor shortcut.
-	var symbol = doc.SymbolFromSource(`$file-name`)
+	var symbol = pri.SymbolFromSource(`$file-name`)
 	fmt.Println(symbol.AsSource())
 	fmt.Println()
 
@@ -38,3 +35,4 @@ func main() {
 	}
 }
 ```
+[Try it out in the Go Playground...]()

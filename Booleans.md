@@ -6,9 +6,6 @@ Each boolean has the following string format:
 ```
 $boolean: "false" | "true"
 ```
-The source of this format is Bali Document Notation™ (Bali) defined
-[here](https://github.com/bali-nebula/go-document-notation/blob/main/v3/syntax.cdsn).
-
 The boolean values support the standard logical operations plus a missing
 one<sup>*</sup>:
  * `NOT a` - true if `a` is not true
@@ -17,7 +14,7 @@ one<sup>*</sup>:
  * `a IOR b` - true if either `a` or `b` or both are true (inclusive)
  * `a XOR b` - true if either `a` is true or `b` is true but not both (exclusive)
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/BooleanClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/BooleanClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -28,12 +25,12 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	pri "github.com/craterdog/go-essential-primitives/v8"
 )
 
 func main() {
 	// Retrieve the class reference.
-	var class = doc.BooleanClass()
+	var class = pri.BooleanClass()
 
 	// Retrieve a class constant.
 	var t = class.True()
@@ -53,3 +50,4 @@ func main() {
 	fmt.Println(class.Xor(t, b))
 }
 ```
+[Try it out in the Go Playground...]()

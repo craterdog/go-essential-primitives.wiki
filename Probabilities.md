@@ -7,9 +7,6 @@ Each probability has the following string format:
 ```
 $probability: 'p' ('0' FRACTION? | "1")
 ```
-The source of this format is Bali Document Notation™ (Bali) defined
-[here](https://github.com/bali-nebula/go-document-notation/blob/main/v3/syntax.cdsn).
-
 The probability values support the standard logical operations plus a missing
 one<sup>*</sup>:
  * `NOT p` - has the value of `1 - p`
@@ -21,7 +18,7 @@ one<sup>*</sup>:
 These operations assume that `p` and `q` are the probabilities of independent
 events.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/ProbabilityClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/ProbabilityClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -32,18 +29,18 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	pri "github.com/craterdog/go-essential-primitives/v8"
 )
 
 func main() {
 	// Create some new probabilities using the module level constructor shortcuts.
-	var p = doc.Probability(0.6)
+	var p = pri.Probability(0.6)
 	fmt.Println(p)
-	var q = doc.ProbabilityFromSource("p0.35")
+	var q = pri.ProbabilityFromSource("p0.35")
 	fmt.Println(q)
 
 	// Call the logical class methods.
-	var class = doc.ProbabilityClass()
+	var class = pri.ProbabilityClass()
 	fmt.Println(class.Not(p))
 	fmt.Println(class.And(p, q))
 	fmt.Println(class.San(p, q))
@@ -51,3 +48,4 @@ func main() {
 	fmt.Println(class.Xor(p, q))
 }
 ```
+[Try it out in the Go Playground...]()

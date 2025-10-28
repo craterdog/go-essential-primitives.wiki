@@ -38,7 +38,7 @@ The following UML diagram shows the `ClassLike` interfaces (shown in blue)
 that are defined for each string class.  The `ClassLike` interfaces define
 the _constructors_ that are used to create new instances of each class type.
 
-![UML Class Model](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/StringsClassModel.jpg)
+![UML Class Model](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/StringsClassModel.jpg)
 
 The `string` package itself defines global functions (shown in orange) for
 accessing each class interface.  The global functions are the only concrete

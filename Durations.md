@@ -7,9 +7,6 @@ Each duration has the following string format:
 ```
 $duration: "~P" (WEEKS | (YEARS? MONTHS? DAYS? ('T' HOURS? MINUTES? SECONDS?)?))
 ```
-The source of this format is Bali Document Notation™ (Bali) defined
-[here](https://github.com/bali-nebula/go-document-notation/blob/main/v3/syntax.cdsn).
-
 Each duration consists of one or more of the following parts:
  * _years_ - the number of years the duration spans
  * _months_ - the number of months the duration spans
@@ -19,7 +16,7 @@ Each duration consists of one or more of the following parts:
  * _minutes_ - the number of minutes the duration spans
  * _seconds_ - the number of seconds the duration spans
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/DurationClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/DurationClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -30,12 +27,12 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	pri "github.com/craterdog/go-essential-primitives/v8"
 )
 
 func main() {
 	// Retrieve the class reference.
-	var class = doc.DurationClass()
+	var class = pri.DurationClass()
 
 	// Retrieve a class constant.
 	var millisecondsPerWeek = class.MillisecondsPerWeek()
@@ -56,3 +53,4 @@ func main() {
 	fmt.Println(duration.GetMilliseconds(), "milliseconds")
 }
 ```
+[Try it out in the Go Playground...]()

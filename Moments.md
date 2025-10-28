@@ -7,9 +7,6 @@ character).  Each moment has the following string format:
 ```
 $moment: '<' SIGN? YEAR ('-' MONTH ('-' DAY ('T' HOUR (':' MINUTE (':' SECOND FRACTION?)?)?)?)?)? '>'
 ```
-The source of this format is Bali Document Notation™ (Bali) defined
-[here](https://github.com/bali-nebula/go-document-notation/blob/main/v3/syntax.cdsn).
-
 Each moment consists of one or more of the following parts:
  * _year_ - the year of the moment in time
  * _month_ - the month of the moment in time
@@ -18,7 +15,7 @@ Each moment consists of one or more of the following parts:
  * _minute_ - the minute of the moment in time
  * _second_ - the second of the moment in time
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/MomentClassModel.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/MomentClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
@@ -29,18 +26,19 @@ package main
 
 import (
 	fmt "fmt"
-	doc "github.com/bali-nebula/go-bali-documents/v3"
+	pri "github.com/craterdog/go-essential-primitives/v8"
 )
 
 func main() {
 	// Create some new moments in time using the module level constructor shortcuts.
-	var first = doc.MomentFromSource("<2001-02-03T04:05:06.789>")
+	var first = pri.MomentFromSource("<2001-02-03T04:05:06.789>")
 	fmt.Println(first)
-	var second = doc.Moment(-451724140250000) // The moment in milliseconds.
+	var second = pri.Moment(-451724140250000) // The moment in milliseconds.
 	fmt.Println(second)
 
 	// Find the duration between the two moments using a class method.
-	var class = doc.MomentClass()
+	var class = pri.MomentClass()
 	fmt.Println(class.Duration(first, second))
 }
 ```
+[Try it out in the Go Playground...]()
