@@ -1,21 +1,14 @@
 [<img src="https://craterdog.com/images/CraterDog.png" width="30%">](https://craterdog.com)
 
 ### Overview
-This module provides a high-level document framework on top of the base Go
-programming environment.  It provides the foundation for the Bali Nebula™
-technology pyramid.
+This project defines a Go based set of classes and interfaces that implement
+some useful high-level immutable primitive data types:
 
 The module includes the following packages:
  * `elements` - a set of immutable elemental class types that add higher level
    functionality and constraints to the primitive Go data types.
  * `strings` - a set of immutable sequential class types that add higher level
    functionality and constraints to the primitive Go string and array types.
- * `ranges` - a set of generic (parameterized) range class types that handle
-   both discrete and continuous ranges of implicit values.
- * `collections` - a set of generic (parameterized) collection class types that
-   provide the commonly needed collections when writing high-level applications.
- * `agents` - a set of agent class types that operate on the types of classes
-   defined above.
 
 ![UML Package Model](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/PackageModel.jpg)
 
