@@ -1,6 +1,6 @@
 * Packages
    * [Elements](Elements)
-   * [Strings](Strings)
+   * [Sequences](Sequences)
 * Elements
    * [Angles](Angles)
    * [Booleans](Booleans)
@@ -12,7 +12,7 @@
    * [Probabilitys](Probabilities)
    * [Resources](Resources)
    * [Symbols](Symbols)
-* Strings
+* Sequences
    * [Binarys](Binaries)
    * [Bytecodes](Bytecodes)
    * [Names](Names)

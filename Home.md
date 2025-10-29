@@ -7,7 +7,7 @@ some useful high-level immutable primitive data types:
 The module includes the following packages:
  * `elements` - a set of immutable elemental class types that add higher level
    functionality and constraints to the primitive Go data types.
- * `strings` - a set of immutable sequential class types that add higher level
+ * `sequences` - a set of immutable sequential class types that add higher level
    functionality and constraints to the primitive Go string and array types.
 
 ![UML Package Model](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/PackageModel.jpg)
