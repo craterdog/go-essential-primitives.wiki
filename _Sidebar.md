@@ -9,11 +9,11 @@
    * [Moments](Moments)
    * [Numbers](Numbers)
    * [Percentages](Percentages)
-   * [Probabilitys](Probabilities)
+   * [Probabilities](Probabilities)
    * [Resources](Resources)
    * [Symbols](Symbols)
 * Sequences
-   * [Binarys](Binaries)
+   * [Binaries](Binaries)
    * [Bytecodes](Bytecodes)
    * [Names](Names)
    * [Narratives](Narratives)
