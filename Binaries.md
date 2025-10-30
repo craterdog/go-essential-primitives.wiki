@@ -26,7 +26,7 @@ import (
 
 func main() {
 	// Create some new binary strings using the module level constructor shortcuts.
-	var binary = pri.Binary(
+	var binary = pri.BinaryFromSource(
 		`'>
     ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
     0123456789+/ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmn
@@ -47,4 +47,4 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/neStRK8HvlQ)

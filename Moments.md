@@ -41,4 +41,4 @@ func main() {
 	fmt.Println(class.Duration(first, second))
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/kH-sfKTOM1T)

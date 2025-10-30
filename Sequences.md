@@ -23,6 +23,8 @@ different types of sequences:
  other components.
  * `Quote` - A quote string is a sequence of runes that form a singleline text
  string.
+ * `Symbol` - A symbol string is a sequence of runes that represents the name of
+ a variable rather than its value.
  * `Tag` - A tag string is a sequence of bytes encoded using base 32 that
  defines a unique identifier that can guarantee that there will be no collisions
  between it and other tags, and makes the tags impossible to guess.

@@ -27,7 +27,7 @@ import (
 
 func main() {
 	// Create some new bytecode strings using the module level constructor shortcuts.
-	var bytecode = pri.Bytecode(`'>
+	var bytecode = pri.BytecodeFromSource(`'>
     :0000:1234:abcd
 <'`)
 	fmt.Println(bytecode)
@@ -45,4 +45,4 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/3673SZjJ_IM)

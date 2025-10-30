@@ -11,7 +11,6 @@
    * [Percentages](Percentages)
    * [Probabilities](Probabilities)
    * [Resources](Resources)
-   * [Symbols](Symbols)
 * Sequences
    * [Binaries](Binaries)
    * [Bytecodes](Bytecodes)
@@ -19,5 +18,6 @@
    * [Narratives](Narratives)
    * [Patterns](Patterns)
    * [Quotes](Quotes)
+   * [Symbols](Symbols)
    * [Tags](Tags)
    * [Versions](Versions)

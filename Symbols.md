@@ -1,7 +1,8 @@
 [<img src="https://craterdog.com/images/CraterDog.png" width="30%">](https://craterdog.com)
 
 ### Overview
-A symbol element represents the name of a variable rather than its value.
+A symbol string is a sequence of characters that defines the name of a variable
+rather than its value.
 Each symbol has the following string format:
 ```
 $symbol: '$' identifier*
@@ -35,4 +36,4 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/uaJ89g3DThH)

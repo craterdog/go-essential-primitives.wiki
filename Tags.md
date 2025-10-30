@@ -38,4 +38,4 @@ func main() {
 	fmt.Println("Hash:", tag.GetHash())
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/-zPWwyej3Ou)

@@ -28,4 +28,4 @@ func main() {
 	fmt.Println(glyph)
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/siSffPZcqBo)

@@ -1,7 +1,7 @@
 [<img src="https://craterdog.com/images/CraterDog.png" width="30%">](https://craterdog.com)
 
 ### Overview
-A version string is a sequence of ordinal numbers [1..) that define a
+A version string is a sequence of ordinal numbers [1..) that defines a
 hierarchical version space.
 Each version string has the following string format:
 ```
@@ -34,4 +34,4 @@ func main() {
 	fmt.Println("Is valid next version:", class.IsValidNextVersion(v5, v1))
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/EHxIcWxP-h9)

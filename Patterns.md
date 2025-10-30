@@ -1,7 +1,7 @@
 [<img src="https://craterdog.com/images/CraterDog.png" width="30%">](https://craterdog.com)
 
 ### Overview
-A pattern string is a sequence of characters that define a
+A pattern string is a sequence of characters that defines a
 [regular expression](https://en.wikipedia.org/wiki/Regular_expression).
 Each pattern string has the following string format:
 ```
@@ -43,4 +43,4 @@ func main() {
 	fmt.Println(any.MatchesText("kat"))
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/fiKlXYYE5vB)

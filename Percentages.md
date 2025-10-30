@@ -29,4 +29,4 @@ func main() {
 	fmt.Println(percentage)
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/YueqnFjdJmN)

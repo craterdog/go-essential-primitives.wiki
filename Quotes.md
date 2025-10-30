@@ -1,7 +1,7 @@
 [<img src="https://craterdog.com/images/CraterDog.png" width="30%">](https://craterdog.com)
 
 ### Overview
-A quote string is a sequence of characters that define a quoted string.
+A quote string is a sequence of characters that defines a quoted string.
 Each quote string has the following string format:
 ```
 $quote: '"' CHARACTER* '"'
@@ -37,4 +37,4 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/IMTkcLFqHnQ)

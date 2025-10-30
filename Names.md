@@ -1,7 +1,7 @@
 [<img src="https://craterdog.com/images/CraterDog.png" width="30%">](https://craterdog.com)
 
 ### Overview
-A name string is a sequence of identifiers that define a hierarchical namespace.
+A name string is a sequence of identifiers that defines a hierarchical namespace.
 Each name string has the following string format:
 ```
 $name: ('/' identifier)+
@@ -26,7 +26,7 @@ func main() {
 	var name = pri.NameFromSource("/bali-nebula")
 	fmt.Println(name)
 	name = pri.Name(
-		[]pri.Identifier{
+		[]pri.Folder{
 			"bali-nebula",
 			"types",
 			"elements",
@@ -44,4 +44,4 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/vEBCgLQ1zfw)

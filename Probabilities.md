@@ -48,4 +48,4 @@ func main() {
 	fmt.Println(class.Xor(p, q))
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/p6rwoAa9OM_-)

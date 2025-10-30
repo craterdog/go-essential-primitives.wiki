@@ -23,9 +23,9 @@ import (
 
 func main() {
 	// Create some new resources using the module level constructor shortcuts.
-	var email = pri.Resource("<mailto:craterdog@google.com>")
+	var email = pri.Resource("mailto:craterdog@google.com")
 	fmt.Println("Resource:", email)
-	var craterdog = pri.Resource("<https://craterdog.com/About.html?sourceId=123#History>")
+	var craterdog = pri.Resource("https://craterdog.com/About.html?sourceId=123#History")
 	fmt.Println("Resource:", craterdog)
 
 	// Retrieve the parts.
@@ -36,4 +36,4 @@ func main() {
 	fmt.Println("Fragment:", craterdog.GetFragment())
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/dWAXvW9t15j)

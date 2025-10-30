@@ -25,8 +25,6 @@ The following element class types are supported in this package:
  range `(0.0..1.0]` and support all of the traditional logic operations.
  * `Resource` - A resource element represents any
  [uniform resource identifier](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) (aka URI).
- * `Symbol` - A symbol element represents the name of a variable rather than
- its value.
 
 To view the details of a particular element class type click on the links listed
 in the side bar in the upper right corner [↗️](Home) of this page.

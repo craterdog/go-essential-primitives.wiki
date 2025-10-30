@@ -51,4 +51,4 @@ func main() {
 	fmt.Println(class.Quotient(zero, zero)) // This is undefined.
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/qatU-FQSGPM)

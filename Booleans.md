@@ -39,7 +39,7 @@ func main() {
 	// Create some new booleans.
 	var a = class.Boolean(false)
 	fmt.Println(a)
-	var b = class.Boolean("true")
+	var b = class.BooleanFromSource("true")
 	fmt.Println(b)
 
 	// Call some logical operations.
@@ -50,4 +50,4 @@ func main() {
 	fmt.Println(class.Xor(t, b))
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/e_VqfDjlYwK)

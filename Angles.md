@@ -36,7 +36,7 @@ func main() {
 	// Create some new angles.
 	var angle = pri.Angle(1.23)
 	fmt.Println(angle)
-	var tau = pri.Angle("~τ") // Will be normalized to zero.
+	var tau = pri.AngleFromSource("~τ") // Will be normalized to zero.
 	fmt.Println(tau)
 
 	// Call some trigonometric operations.
@@ -45,4 +45,4 @@ func main() {
 	fmt.Println(class.Tangent(angle))
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/r6M8Nn3Ydvc)

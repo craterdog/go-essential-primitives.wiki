@@ -53,4 +53,4 @@ func main() {
 	fmt.Println(duration.GetMilliseconds(), "milliseconds")
 }
 ```
-[Try it out in the Go Playground...]()
+[Try it out in the Go Playground...](https://go.dev/play/p/ZNCFZCa3HiC)
