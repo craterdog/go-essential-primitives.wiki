@@ -7,8 +7,8 @@ component types, a sequence is immutable.
 
 ⚠️  Note, the Go intrinsic string data type is really a sequence of characters,
 which is a specific type of sequence with an overly general name.  Our use of the
-term sequence refers to a general classification of string types containing eight
-different types of sequences:
+term sequence refers to a general classification of string types containing the
+following different types of sequences:
  * `Binary` - A binary string is a sequence of base 64 encoded bytes representing
  arbitrary data.
  * `Bytecode` - A bytecode string is a sequence of base 16 encoded 16 bit positive
