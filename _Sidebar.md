@@ -14,6 +14,7 @@
 * Sequences
    * [Binaries](Binaries)
    * [Bytecodes](Bytecodes)
+   * [Identifiers](Identifiers)
    * [Names](Names)
    * [Narratives](Narratives)
    * [Patterns](Patterns)

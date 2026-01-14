@@ -5,8 +5,7 @@ A symbol string is a sequence of characters that defines the name of a variable
 rather than its value.
 Each symbol has the following string format:
 ```
-$symbol: '$' identifier*
-$identifier: LETTER (LETTER | DIGIT | '-')*
+$symbol: '$' LETTER ('-'? (LETTER | DIGIT))*
 ```
 ![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/SymbolClassModel.jpg)
 

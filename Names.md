@@ -4,8 +4,9 @@
 A name string is a sequence of identifiers that defines a hierarchical namespace.
 Each name string has the following string format:
 ```
-$name: ('/' identifier)+
-$identifier: LETTER (LETTER | DIGIT | '-')*
+$name: ('/' segment)+
+
+$segment: LETTER (('-' | '.')? (LETTER | DIGIT))*
 ```
 ![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-primitives/docs/images/NameClassModel.jpg)
 
